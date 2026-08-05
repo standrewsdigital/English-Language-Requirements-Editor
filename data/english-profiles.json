@@ -3,64 +3,6 @@
     "id": "1-d",
     "label": "Profile 1-D (Direct entry)",
     "variant": "d",
-    "tests_undergraduate": [
-      {
-        "name": "Cambridge English Qualifications",
-        "overall": "191",
-        "reading": "185",
-        "writing": "185",
-        "listening": "185",
-        "speaking": "185"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)",
-        "overall": "7.5",
-        "reading": "7.0",
-        "writing": "7.0",
-        "listening": "7.0",
-        "speaking": "7.0"
-      },
-      {
-        "name": "LanguageCert Academic",
-        "overall": "80",
-        "reading": "75",
-        "writing": "75",
-        "listening": "75",
-        "speaking": "75"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC2",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic",
-        "overall": "80",
-        "reading": "76",
-        "writing": "76",
-        "listening": "76",
-        "speaking": "76"
-      },
-      {
-        "name": "TOEFL iBT",
-        "overall": "100",
-        "listening": "22",
-        "reading": "22",
-        "writing": "26",
-        "speaking": "24"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III",
-        "overall": "Distinction",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      }
-    ],
     "tests_postgraduate": [
       {
         "name": "Cambridge English Qualifications",
@@ -136,62 +78,6 @@
       }
     ],
     "tests": [
-      {
-        "name": "Cambridge English Qualifications-undergraduate",
-        "overall": "191",
-        "reading": "185",
-        "writing": "185",
-        "listening": "185",
-        "speaking": "185"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)-undergraduate",
-        "overall": "7.5",
-        "reading": "7.0",
-        "writing": "7.0",
-        "listening": "7.0",
-        "speaking": "7.0"
-      },
-      {
-        "name": "LanguageCert Academic-undergraduate",
-        "overall": "80",
-        "reading": "75",
-        "writing": "75",
-        "listening": "75",
-        "speaking": "75"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC2-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic-undergraduate",
-        "overall": "80",
-        "reading": "76",
-        "writing": "76",
-        "listening": "76",
-        "speaking": "76"
-      },
-      {
-        "name": "TOEFL iBT-undergraduate",
-        "overall": "100",
-        "listening": "22",
-        "reading": "22",
-        "writing": "26",
-        "speaking": "24"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III-undergraduate",
-        "overall": "Distinction",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
       {
         "name": "Cambridge English Qualifications-postgraduate",
         "overall": "191",
@@ -636,7 +522,7 @@
       },
       {
         "name": "Trinity Integrated Skills in English (ISE) SELT II",
-        "overall": "Merit (or Pass at level III SELT)",
+        "overall": "Merit (or Pass at level III SELT)",
         "reading": "Pass (or Pass at level III SELT)",
         "writing": "Pass (or Pass at level III SELT)",
         "listening": "Pass (or Pass at level III SELT)",
@@ -678,7 +564,7 @@
       },
       {
         "name": "Trinity Integrated Skills in English (ISE) SELT II-general",
-        "overall": "Merit (or Pass at level III SELT)",
+        "overall": "Merit (or Pass at level III SELT)",
         "reading": "Pass (or Pass at level III SELT)",
         "writing": "Pass (or Pass at level III SELT)",
         "listening": "Pass (or Pass at level III SELT)",
@@ -846,7 +732,7 @@
       },
       {
         "name": "Trinity Integrated Skills in English (ISE) SELT II",
-        "overall": "Merit (or Pass at level III SELT)",
+        "overall": "Merit (or Pass at level III SELT)",
         "reading": "Merit (or Pass at level III SELT)",
         "writing": "Merit (or Pass at level III SELT)",
         "listening": "Merit (or Pass at level III SELT)",
@@ -888,7 +774,7 @@
       },
       {
         "name": "Trinity Integrated Skills in English (ISE) SELT II-general",
-        "overall": "Merit (or Pass at level III SELT)",
+        "overall": "Merit (or Pass at level III SELT)",
         "reading": "Merit (or Pass at level III SELT)",
         "writing": "Merit (or Pass at level III SELT)",
         "listening": "Merit (or Pass at level III SELT)",
@@ -1056,7 +942,7 @@
       },
       {
         "name": "Trinity Integrated Skills in English (ISE) SELT II",
-        "overall": "Merit (or Pass at level III SELT)",
+        "overall": "Merit (or Pass at level III SELT)",
         "reading": "Pass (or Pass at level III SELT)",
         "writing": "Pass (or Pass at level III SELT)",
         "listening": "Pass (or Pass at level III SELT)",
@@ -1098,7 +984,7 @@
       },
       {
         "name": "Trinity Integrated Skills in English (ISE) SELT II-general",
-        "overall": "Merit (or Pass at level III SELT)",
+        "overall": "Merit (or Pass at level III SELT)",
         "reading": "Pass (or Pass at level III SELT)",
         "writing": "Pass (or Pass at level III SELT)",
         "listening": "Pass (or Pass at level III SELT)",
@@ -1555,72 +1441,6 @@
     "id": "3-d",
     "label": "Profile 3-D (Direct entry)",
     "variant": "d",
-    "tests_undergraduate": [
-      {
-        "name": "Cambridge English Qualifications",
-        "overall": "185",
-        "reading": "176",
-        "writing": "176",
-        "listening": "176",
-        "speaking": "176"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)",
-        "overall": "7.0",
-        "reading": "6.5",
-        "writing": "6.5",
-        "listening": "6.5",
-        "speaking": "6.5"
-      },
-      {
-        "name": "LanguageCert Academic",
-        "overall": "75",
-        "reading": "70",
-        "writing": "70",
-        "listening": "70",
-        "speaking": "70"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic",
-        "overall": "76",
-        "reading": "70",
-        "writing": "70",
-        "listening": "70",
-        "speaking": "70"
-      },
-      {
-        "name": "TOEFL iBT",
-        "overall": "91",
-        "listening": "19",
-        "reading": "19",
-        "writing": "23",
-        "speaking": "22"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "Pre-sessional or AEQC",
-        "overall": "14",
-        "reading": "11",
-        "writing": "11",
-        "listening": "11",
-        "speaking": "11"
-      }
-    ],
     "tests_postgraduate": [
       {
         "name": "Cambridge English Qualifications",
@@ -1704,70 +1524,6 @@
       }
     ],
     "tests": [
-      {
-        "name": "Cambridge English Qualifications-undergraduate",
-        "overall": "185",
-        "reading": "176",
-        "writing": "176",
-        "listening": "176",
-        "speaking": "176"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)-undergraduate",
-        "overall": "7.0",
-        "reading": "6.5",
-        "writing": "6.5",
-        "listening": "6.5",
-        "speaking": "6.5"
-      },
-      {
-        "name": "LanguageCert Academic-undergraduate",
-        "overall": "75",
-        "reading": "70",
-        "writing": "70",
-        "listening": "70",
-        "speaking": "70"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic-undergraduate",
-        "overall": "76",
-        "reading": "70",
-        "writing": "70",
-        "listening": "70",
-        "speaking": "70"
-      },
-      {
-        "name": "TOEFL iBT-undergraduate",
-        "overall": "91",
-        "listening": "19",
-        "reading": "19",
-        "writing": "23",
-        "speaking": "22"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "Pre-sessional or AEQC-undergraduate",
-        "overall": "14",
-        "reading": "11",
-        "writing": "11",
-        "listening": "11",
-        "speaking": "11"
-      },
       {
         "name": "Cambridge English Qualifications-postgraduate",
         "overall": "185",
@@ -2064,72 +1820,6 @@
     "id": "4-d",
     "label": "Profile 4-D (Direct entry)",
     "variant": "d",
-    "tests_undergraduate": [
-      {
-        "name": "Cambridge English Qualifications",
-        "overall": "185",
-        "listening": "169",
-        "reading": "169",
-        "writing": "185",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)",
-        "overall": "7.0",
-        "listening": "6.0",
-        "reading": "6.0",
-        "writing": "7.0",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic",
-        "overall": "75",
-        "listening": "65",
-        "reading": "65",
-        "writing": "65",
-        "speaking": "75"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic",
-        "overall": "76",
-        "listening": "64",
-        "reading": "64",
-        "writing": "76",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT",
-        "overall": "91",
-        "listening": "16",
-        "reading": "16",
-        "writing": "26",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "Pre-sessional or AEQC",
-        "overall": "14",
-        "listening": "7",
-        "reading": "7",
-        "writing": "14",
-        "speaking": "7"
-      }
-    ],
     "tests_postgraduate": [
       {
         "name": "Cambridge English Qualifications",
@@ -2213,70 +1903,6 @@
       }
     ],
     "tests": [
-      {
-        "name": "Cambridge English Qualifications-undergraduate",
-        "overall": "185",
-        "listening": "169",
-        "reading": "169",
-        "writing": "185",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)-undergraduate",
-        "overall": "7.0",
-        "listening": "6.0",
-        "reading": "6.0",
-        "writing": "7.0",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic-undergraduate",
-        "overall": "75",
-        "listening": "65",
-        "reading": "65",
-        "writing": "65",
-        "speaking": "75"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic-undergraduate",
-        "overall": "76",
-        "listening": "64",
-        "reading": "64",
-        "writing": "76",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT-undergraduate",
-        "overall": "91",
-        "listening": "16",
-        "reading": "16",
-        "writing": "26",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "Pre-sessional or AEQC-undergraduate",
-        "overall": "14",
-        "listening": "7",
-        "reading": "7",
-        "writing": "14",
-        "speaking": "7"
-      },
       {
         "name": "Cambridge English Qualifications-postgraduate",
         "overall": "185",
@@ -2573,72 +2199,6 @@
     "id": "5-d",
     "label": "Profile 5-D (Direct entry)",
     "variant": "d",
-    "tests_undergraduate": [
-      {
-        "name": "Cambridge English Qualifications",
-        "overall": "185",
-        "reading": "169",
-        "writing": "169",
-        "listening": "169",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)",
-        "overall": "7.0",
-        "reading": "6.0",
-        "writing": "6.0",
-        "listening": "6.0",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic",
-        "overall": "75",
-        "reading": "65",
-        "writing": "65",
-        "listening": "65",
-        "speaking": "65"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic",
-        "overall": "76",
-        "reading": "64",
-        "writing": "64",
-        "listening": "64",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT",
-        "overall": "91",
-        "listening": "16",
-        "reading": "16",
-        "writing": "19",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "Pre-sessional or AEQC",
-        "overall": "14",
-        "reading": "7",
-        "writing": "7",
-        "listening": "7",
-        "speaking": "7"
-      }
-    ],
     "tests_postgraduate": [
       {
         "name": "Cambridge English Qualifications",
@@ -2722,70 +2282,6 @@
       }
     ],
     "tests": [
-      {
-        "name": "Cambridge English Qualifications-undergraduate",
-        "overall": "185",
-        "reading": "169",
-        "writing": "169",
-        "listening": "169",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)-undergraduate",
-        "overall": "7.0",
-        "reading": "6.0",
-        "writing": "6.0",
-        "listening": "6.0",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic-undergraduate",
-        "overall": "75",
-        "reading": "65",
-        "writing": "65",
-        "listening": "65",
-        "speaking": "65"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic-undergraduate",
-        "overall": "76",
-        "reading": "64",
-        "writing": "64",
-        "listening": "64",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT-undergraduate",
-        "overall": "91",
-        "listening": "16",
-        "reading": "16",
-        "writing": "19",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) III-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "Pre-sessional or AEQC-undergraduate",
-        "overall": "14",
-        "reading": "7",
-        "writing": "7",
-        "listening": "7",
-        "speaking": "7"
-      },
       {
         "name": "Cambridge English Qualifications-postgraduate",
         "overall": "185",
@@ -3082,72 +2578,6 @@
     "id": "6-d",
     "label": "Profile 6-D (Direct entry)",
     "variant": "d",
-    "tests_undergraduate": [
-      {
-        "name": "Cambridge English Qualifications",
-        "overall": "176",
-        "listening": "169",
-        "reading": "169",
-        "writing": "176",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)",
-        "overall": "6.5",
-        "listening": "6.0",
-        "reading": "6.0",
-        "writing": "6.5",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic",
-        "overall": "70",
-        "listening": "65",
-        "reading": "65",
-        "writing": "70",
-        "speaking": "65"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic",
-        "overall": "70",
-        "listening": "64",
-        "reading": "64",
-        "writing": "70",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT",
-        "overall": "81",
-        "listening": "16",
-        "reading": "16",
-        "writing": "23",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) II",
-        "overall": "Distinction (or Pass at level III)",
-        "reading": "Distinction (or Pass at level III)",
-        "writing": "Distinction (or Pass at level III)",
-        "listening": "Distinction (or Pass at level III)",
-        "speaking": "Distinction (or Pass at level III)"
-      },
-      {
-        "name": "Pre-sessional or AEQC",
-        "overall": "11",
-        "listening": "7",
-        "reading": "7",
-        "writing": "11",
-        "speaking": "7"
-      }
-    ],
     "tests_postgraduate": [
       {
         "name": "Cambridge English Qualifications",
@@ -3231,70 +2661,6 @@
       }
     ],
     "tests": [
-      {
-        "name": "Cambridge English Qualifications-undergraduate",
-        "overall": "176",
-        "listening": "169",
-        "reading": "169",
-        "writing": "176",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)-undergraduate",
-        "overall": "6.5",
-        "listening": "6.0",
-        "reading": "6.0",
-        "writing": "6.5",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic-undergraduate",
-        "overall": "70",
-        "listening": "65",
-        "reading": "65",
-        "writing": "70",
-        "speaking": "65"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic-undergraduate",
-        "overall": "70",
-        "listening": "64",
-        "reading": "64",
-        "writing": "70",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT-undergraduate",
-        "overall": "81",
-        "listening": "16",
-        "reading": "16",
-        "writing": "23",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) II-undergraduate",
-        "overall": "Distinction (or Pass at level III)",
-        "reading": "Distinction (or Pass at level III)",
-        "writing": "Distinction (or Pass at level III)",
-        "listening": "Distinction (or Pass at level III)",
-        "speaking": "Distinction (or Pass at level III)"
-      },
-      {
-        "name": "Pre-sessional or AEQC-undergraduate",
-        "overall": "11",
-        "listening": "7",
-        "reading": "7",
-        "writing": "11",
-        "speaking": "7"
-      },
       {
         "name": "Cambridge English Qualifications-postgraduate",
         "overall": "176",
@@ -3591,72 +2957,6 @@
     "id": "7-d",
     "label": "Profile 7-D (Direct entry)",
     "variant": "d",
-    "tests_undergraduate": [
-      {
-        "name": "Cambridge English Qualifications",
-        "overall": "176",
-        "reading": "169",
-        "writing": "169",
-        "listening": "169",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)",
-        "overall": "6.5",
-        "reading": "6.0",
-        "writing": "6.0",
-        "listening": "6.0",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic",
-        "overall": "70",
-        "reading": "65",
-        "writing": "65",
-        "listening": "65",
-        "speaking": "65"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic",
-        "overall": "70",
-        "reading": "64",
-        "writing": "64",
-        "listening": "64",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT",
-        "overall": "81",
-        "listening": "16",
-        "reading": "16",
-        "writing": "19",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) II",
-        "overall": "Distinction (or Pass at level III)",
-        "reading": "Merit (or Pass at level III)",
-        "writing": "Merit (or Pass at level III)",
-        "listening": "Merit (or Pass at level III)",
-        "speaking": "Merit (or Pass at level III)"
-      },
-      {
-        "name": "Pre-sessional or AEQC",
-        "overall": "11",
-        "reading": "7",
-        "writing": "7",
-        "listening": "7",
-        "speaking": "7"
-      }
-    ],
     "tests_postgraduate": [
       {
         "name": "Cambridge English Qualifications",
@@ -3740,70 +3040,6 @@
       }
     ],
     "tests": [
-      {
-        "name": "Cambridge English Qualifications-undergraduate",
-        "overall": "176",
-        "reading": "169",
-        "writing": "169",
-        "listening": "169",
-        "speaking": "169"
-      },
-      {
-        "name": "IELTS Academic (including IELTS One Skill retake)-undergraduate",
-        "overall": "6.5",
-        "reading": "6.0",
-        "writing": "6.0",
-        "listening": "6.0",
-        "speaking": "6.0"
-      },
-      {
-        "name": "LanguageCert Academic-undergraduate",
-        "overall": "70",
-        "reading": "65",
-        "writing": "65",
-        "listening": "65",
-        "speaking": "65"
-      },
-      {
-        "name": "PSI Skills for English UKVI 4SC1-undergraduate",
-        "overall": "Pass",
-        "reading": "Pass",
-        "writing": "Pass",
-        "listening": "Pass",
-        "speaking": "Pass"
-      },
-      {
-        "name": "PTE Academic-undergraduate",
-        "overall": "70",
-        "reading": "64",
-        "writing": "64",
-        "listening": "64",
-        "speaking": "64"
-      },
-      {
-        "name": "TOEFL iBT-undergraduate",
-        "overall": "81",
-        "listening": "16",
-        "reading": "16",
-        "writing": "19",
-        "speaking": "19"
-      },
-      {
-        "name": "Trinity Integrated Skills in English (ISE) II-undergraduate",
-        "overall": "Distinction (or Pass at level III)",
-        "reading": "Merit (or Pass at level III)",
-        "writing": "Merit (or Pass at level III)",
-        "listening": "Merit (or Pass at level III)",
-        "speaking": "Merit (or Pass at level III)"
-      },
-      {
-        "name": "Pre-sessional or AEQC-undergraduate",
-        "overall": "11",
-        "reading": "7",
-        "writing": "7",
-        "listening": "7",
-        "speaking": "7"
-      },
       {
         "name": "Cambridge English Qualifications-postgraduate",
         "overall": "176",
