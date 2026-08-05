@@ -43,11 +43,12 @@ function initApp() {
     State.db = JSON.parse(savedDraft);
     State.hasUnsavedChanges = true;
     renderSidebar();
-    showToast('<span class="toast-icon">📝</span> Recovered unsaved draft');
+    showToast('<span class="toast-icon">??</span> Recovered unsaved draft');
   } else {
-    fetch("data/english-profiles.json")
+    // Call the PHP script instead of the static JSON file
+    fetch("get_latest_english.php?t=" + Date.now())
       .then((res) => {
-        if (!res.ok) throw new Error("Could not find json file.");
+        if (!res.ok) throw new Error("Could not load data.");
         return res.json();
       })
       .then((data) => {
@@ -55,8 +56,8 @@ function initApp() {
         renderSidebar();
       })
       .catch((err) => {
-        console.error("Error loading JSON", err);
-        DOM.emptyState.innerHTML = `<div class="empty-icon error-icon">⚠️</div><h2>Error Loading Data</h2><p>Could not load data/english-profiles.json. Check console.</p>`;
+        console.error("Load error:", err);
+        DOM.emptyState.innerHTML = `<h2>Error</h2><p>Could not load profiles. Check server permissions.</p>`;
       });
   }
 }
@@ -133,7 +134,6 @@ function renderTests() {
   const data = State.db[State.activeIndex];
 
   // Data safety initialization
-  if (!data.tests_undergraduate) data.tests_undergraduate = [];
   if (!data.tests_postgraduate) data.tests_postgraduate = [];
   if (!data.tests_general) data.tests_general = [];
 
@@ -141,12 +141,7 @@ function renderTests() {
 
   if (data.variant === "d") {
     htmlString += buildTestGroupHTML(
-      "🎓 Undergraduate Requirements",
-      "tests_undergraduate",
-      data.tests_undergraduate,
-    );
-    htmlString += buildTestGroupHTML(
-      "🎓 Postgraduate Requirements",
+      "🎓 Entry Requirements",
       "tests_postgraduate",
       data.tests_postgraduate,
     );
@@ -319,7 +314,6 @@ window.addProfile = function () {
     id: "NEW",
     label: "New Profile",
     variant: "d",
-    tests_undergraduate: [],
     tests_postgraduate: [],
     tests_general: [],
   });
@@ -340,11 +334,12 @@ window.deleteProfile = function () {
 };
 
 window.saveJSON = function () {
-  // Clean empty test arrays based on variant type before exporting
+  // 1. Clean data based on variant
   const dataToSave = State.db.map((p) => {
     const clean = { ...p };
     if (clean.variant === "d") {
       delete clean.tests_general;
+      delete clean.tests_undergraduate; // Strips legacy array out on save
     } else {
       delete clean.tests_undergraduate;
       delete clean.tests_postgraduate;
@@ -352,23 +347,28 @@ window.saveJSON = function () {
     return clean;
   });
 
-  const now = new Date();
-  const pad = (num) => String(num).padStart(2, "0");
-  const timestamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}-${pad(now.getHours())}${pad(now.getMinutes())}${pad(now.getSeconds())}`;
+  showToast('<span class="toast-icon">?</span> Saving version to server...');
 
-  const blob = new Blob([JSON.stringify(dataToSave, null, 2)], {
-    type: "application/json",
-  });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `english-profiles-${timestamp}.json`;
-  a.click();
-  URL.revokeObjectURL(url);
-
-  State.hasUnsavedChanges = false;
-  localStorage.removeItem("english_draft_db");
-  showToast('<span class="toast-icon">✓</span> Profiles saved successfully');
+  // 2. Send to PHP
+  fetch("save_english.php", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(dataToSave, null, 2),
+  })
+    .then((res) => res.json())
+    .then((data) => {
+      if (data.status === "success") {
+        State.hasUnsavedChanges = false;
+        localStorage.removeItem("english_draft_db");
+        showToast('<span class="toast-icon">?</span> ' + data.message);
+      } else {
+        throw new Error(data.message);
+      }
+    })
+    .catch((err) => {
+      console.error("Save failed:", err);
+      showToast('<span class="toast-icon">?</span> Save Error: ' + err.message);
+    });
 };
 
 // --- 7. UTILITIES ---
